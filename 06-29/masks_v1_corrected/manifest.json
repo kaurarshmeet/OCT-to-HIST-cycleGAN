@@ -1,0 +1,646 @@
+[
+  {
+    "sample_id": "acid_1_e3",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5103055555555556
+  },
+  {
+    "sample_id": "alce_92",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5305476626947755
+  },
+  {
+    "sample_id": "apia_1_fa",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5560403919216157
+  },
+  {
+    "sample_id": "asus_1_5b",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6643415555555555
+  },
+  {
+    "sample_id": "atom_a8",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5267126666666667
+  },
+  {
+    "sample_id": "audi_1_cc",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.4032758122743682
+  },
+  {
+    "sample_id": "baku_1_3a",
+    "source": "refined",
+    "provenance": "/Users/arshmeetkaur/OCT-to-HIST-cycleGAN/06-29/masks_v1_sam2_refined/baku_1_3a__refined_mask.png",
+    "note": "",
+    "positive_fraction": 0.36868093333333335
+  },
+  {
+    "sample_id": "bear_1_7a",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.44283370370370373
+  },
+  {
+    "sample_id": "bern_2_e9",
+    "source": "sam2pts",
+    "provenance": "/Users/arshmeetkaur/OCT-to-HIST-cycleGAN/06-29/priors_from_06-25/prior_pts/masks/bern_2_e9__sam2_mask.png",
+    "note": "",
+    "positive_fraction": 0.7282471580491382
+  },
+  {
+    "sample_id": "bern_3_92",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5247864
+  },
+  {
+    "sample_id": "blud_1_de",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.47398239823982397
+  },
+  {
+    "sample_id": "boye_5b",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.8557533160322953
+  },
+  {
+    "sample_id": "buhl_1_42",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.805395
+  },
+  {
+    "sample_id": "buse_1_d6",
+    "source": "refined",
+    "provenance": "/Users/arshmeetkaur/OCT-to-HIST-cycleGAN/06-29/masks_v1_sam2_refined/buse_1_d6__refined_mask.png",
+    "note": "",
+    "positive_fraction": 0.31021729662466946
+  },
+  {
+    "sample_id": "cane_1_68",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.4468537777777778
+  },
+  {
+    "sample_id": "cane_2_aa",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.4921718888888889
+  },
+  {
+    "sample_id": "cerf_2_ae",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6041970370370371
+  },
+  {
+    "sample_id": "chad_1_1b",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.603418
+  },
+  {
+    "sample_id": "chat_2_69",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5939255555555556
+  },
+  {
+    "sample_id": "ciad_2_da",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.37227574074074077
+  },
+  {
+    "sample_id": "codm_1_76",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5197587494167055
+  },
+  {
+    "sample_id": "deer_1_7a",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.7473301900271467
+  },
+  {
+    "sample_id": "derd_1_ee",
+    "source": "refined",
+    "provenance": "/Users/arshmeetkaur/OCT-to-HIST-cycleGAN/06-29/masks_v1_sam2_refined/derd_1_ee__refined_mask.png",
+    "note": "",
+    "positive_fraction": 0.2526259259259259
+  },
+  {
+    "sample_id": "drip_1_c8",
+    "source": "sam2pts",
+    "provenance": "/Users/arshmeetkaur/OCT-to-HIST-cycleGAN/06-29/priors_from_06-25/prior_pts/masks/drip_1_c8__sam2_mask.png",
+    "note": "",
+    "positive_fraction": 0.50034
+  },
+  {
+    "sample_id": "esel_c8",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6953140812044921
+  },
+  {
+    "sample_id": "fifa_1_02",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.802461
+  },
+  {
+    "sample_id": "fiji_c3",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5810243333333334
+  },
+  {
+    "sample_id": "fink_1_ca",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6245572222222222
+  },
+  {
+    "sample_id": "forh_1_0c",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.545184
+  },
+  {
+    "sample_id": "frog_1_6a",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.3523205555555556
+  },
+  {
+    "sample_id": "gaay_1_f7",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6286705555555555
+  },
+  {
+    "sample_id": "gans_2_87",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5536547526547526
+  },
+  {
+    "sample_id": "geai_1_e5",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6876694444444444
+  },
+  {
+    "sample_id": "geai_2_11",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.33017962962962966
+  },
+  {
+    "sample_id": "gobi_1_f9",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.4168856296296296
+  },
+  {
+    "sample_id": "goon_1_ad",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5397389245340666
+  },
+  {
+    "sample_id": "goph_fb",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.8609297290289122
+  },
+  {
+    "sample_id": "grou_e5",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5663398311842781
+  },
+  {
+    "sample_id": "grue_1_90",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5565400528853632
+  },
+  {
+    "sample_id": "hans_1_fa",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.32529433333333335
+  },
+  {
+    "sample_id": "huhn_ea",
+    "source": "sam2pts",
+    "provenance": "/Users/arshmeetkaur/OCT-to-HIST-cycleGAN/06-29/priors_from_06-25/prior_pts/masks/huhn_ea__sam2_mask.png",
+    "note": "",
+    "positive_fraction": 0.5624426365547217
+  },
+  {
+    "sample_id": "hulu_1_b7",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6378392222222222
+  },
+  {
+    "sample_id": "hund_2_a6",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6233170840289372
+  },
+  {
+    "sample_id": "inde_1_9f",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5282702413687749
+  },
+  {
+    "sample_id": "iraq_1_cb",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5242767777777778
+  },
+  {
+    "sample_id": "java_2_dd",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5447435555555555
+  },
+  {
+    "sample_id": "juba_1_f0",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5180415
+  },
+  {
+    "sample_id": "judo_1_7d",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5788291111111111
+  },
+  {
+    "sample_id": "kier_1_5f",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.7406325555555555
+  },
+  {
+    "sample_id": "kite_2_bc",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.7690001666666667
+  },
+  {
+    "sample_id": "kuba_1_6f",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.3696721672167217
+  },
+  {
+    "sample_id": "lima_1_a1",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.8182096401900882
+  },
+  {
+    "sample_id": "lion_1_6c",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.493039961482908
+  },
+  {
+    "sample_id": "lisp_e8",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.4445212121212121
+  },
+  {
+    "sample_id": "lore_23",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.7330299551332805
+  },
+  {
+    "sample_id": "mali_8f",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.548727972364336
+  },
+  {
+    "sample_id": "mero_1_91",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.4842329938900204
+  },
+  {
+    "sample_id": "mono_1_e2",
+    "source": "refined",
+    "provenance": "/Users/arshmeetkaur/OCT-to-HIST-cycleGAN/06-29/masks_v1_sam2_refined/mono_1_e2__refined_mask.png",
+    "note": "",
+    "positive_fraction": 0.3865237037037037
+  },
+  {
+    "sample_id": "munt_d6",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6088188730482009
+  },
+  {
+    "sample_id": "oont_8c",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6482436666666667
+  },
+  {
+    "sample_id": "orca_2_db",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6187728416999851
+  },
+  {
+    "sample_id": "orso_a7",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.671086
+  },
+  {
+    "sample_id": "ours_1_6f",
+    "source": "filledpts",
+    "provenance": "/Users/arshmeetkaur/OCT-to-HIST-cycleGAN/06-29/priors_from_06-25/prior_pts/filled_masks/ours_1_6f__filled_mask.png",
+    "note": "",
+    "positive_fraction": 0.4659257407407407
+  },
+  {
+    "sample_id": "ours_2_65",
+    "source": "refined",
+    "provenance": "/Users/arshmeetkaur/OCT-to-HIST-cycleGAN/06-29/masks_v1_sam2_refined/ours_2_65__refined_mask.png",
+    "note": "",
+    "positive_fraction": 0.377985
+  },
+  {
+    "sample_id": "ours_3_b4",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.2158473611111111
+  },
+  {
+    "sample_id": "paon_1_fa",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5587941111111111
+  },
+  {
+    "sample_id": "piad_1_9f",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.7092343806428314
+  },
+  {
+    "sample_id": "pore_e8",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6506010759083045
+  },
+  {
+    "sample_id": "raia_1_f2",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.41646377777777777
+  },
+  {
+    "sample_id": "rali_2_99",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5580912594802935
+  },
+  {
+    "sample_id": "rata_1_e2",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5108357407407408
+  },
+  {
+    "sample_id": "rato_1_92",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.38251270088128564
+  },
+  {
+    "sample_id": "riga_1_d5",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.31997966666666666
+  },
+  {
+    "sample_id": "risk_1_50",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.666632
+  },
+  {
+    "sample_id": "rola_2_4f",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.36923527777777776
+  },
+  {
+    "sample_id": "rola_3_0f",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6103470666666667
+  },
+  {
+    "sample_id": "suar_3a",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.704984986423894
+  },
+  {
+    "sample_id": "sumo_1_11",
+    "source": "refined",
+    "provenance": "/Users/arshmeetkaur/OCT-to-HIST-cycleGAN/06-29/masks_v1_sam2_refined/sumo_1_11__refined_mask.png",
+    "note": "",
+    "positive_fraction": 0.2722501388888889
+  },
+  {
+    "sample_id": "suva_2_24",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.443064
+  },
+  {
+    "sample_id": "thon_1_40",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6579941333333333
+  },
+  {
+    "sample_id": "toad_1_9c",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.3444655555555556
+  },
+  {
+    "sample_id": "togo_2_45",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.7503240938435233
+  },
+  {
+    "sample_id": "topo_2_ba",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5713546666666667
+  },
+  {
+    "sample_id": "tota_1_4f",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5667421666666667
+  },
+  {
+    "sample_id": "tuah_2_7f",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.8647074683846337
+  },
+  {
+    "sample_id": "ullu_1_ed",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5191968055555556
+  },
+  {
+    "sample_id": "urso_1_34",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5809444444444445
+  },
+  {
+    "sample_id": "vhdl_1_66",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.39797523661350964
+  },
+  {
+    "sample_id": "vhdl_2_6c",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.4819813333333333
+  },
+  {
+    "sample_id": "wels_1_2c",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.5309387151967646
+  },
+  {
+    "sample_id": "wels_2_f1",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6083416666666667
+  },
+  {
+    "sample_id": "wolf_1_c9",
+    "source": "manual_edit",
+    "provenance": "hand-edited live via serve_mask_editor.py (was: manual_edit)",
+    "note": "",
+    "positive_fraction": 0.6328480555555556
+  }
+]
